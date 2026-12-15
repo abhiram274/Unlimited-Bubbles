@@ -1,0 +1,42 @@
+name: New technology proposal
+description: Propose a technology, framework, standard, or emerging topic.
+title: "[Technology]: "
+labels: ["new-technology", "needs-triage"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Technology name
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Official documentation or website
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is it?
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why should it be included?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Suggested knowledge areas
+      description: Concepts, tutorials, examples, ecosystem, comparisons, limitations.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked (YYYY-MM-DD)
+    validations:
+      required: true

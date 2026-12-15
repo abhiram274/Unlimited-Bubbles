@@ -1,0 +1,55 @@
+name: Knowledge request
+description: Identify a missing concept, tutorial, or learning resource.
+title: "[Knowledge]: "
+labels: ["knowledge-request", "needs-triage"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: What knowledge is missing?
+      placeholder: React hooks, Java collections, TCP/IP...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Knowledge area
+      options:
+        - Programming
+        - Artificial Intelligence
+        - Cloud and DevOps
+        - Web Development
+        - Cybersecurity
+        - Open Source
+        - Computer Science
+        - Emerging Technologies
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What should be covered?
+      description: List the specific concepts or questions this issue should address.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Suggested difficulty
+      options: ["Beginner", "Intermediate", "Advanced", "All levels"]
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What should a complete contribution include?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Starting sources (optional)
+      description: Official documentation or primary sources, if known.

@@ -1,0 +1,29 @@
+name: Category proposal
+description: Suggest a new knowledge category or a significant restructure.
+title: "[Category]: "
+labels: ["category-proposal", "needs-triage"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed category name
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose and scope
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example topics that belong here
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Why existing categories are insufficient
+    validations:
+      required: true

@@ -1,0 +1,54 @@
+name: Tool or open-source project submission
+description: Propose a useful developer tool, AI tool, agent, library, or repository.
+title: "[Tool]: "
+labels: ["tool-submission", "needs-triage"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool or project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website or repository URL
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What does it do and who is it useful for?
+    validations:
+      required: true
+  - type: dropdown
+    id: availability
+    attributes:
+      label: Availability (your current understanding)
+      options:
+        - Open source (license identified)
+        - Source available (license unclear)
+        - Free to use / proprietary
+        - Freemium
+        - Paid
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and evidence URL
+      description: Do not guess. Enter unknown if not verified.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and caveats
+      description: Maintenance, supported platforms, pricing date, limitations, and sources.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked (YYYY-MM-DD)
+    validations:
+      required: true

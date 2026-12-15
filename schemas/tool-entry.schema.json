@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/unlimited-bubbles/tool-entry.schema.json",
+  "title": "Unlimited Bubbles tool entry metadata",
+  "type": "object",
+  "required": [
+    "name",
+    "official_url",
+    "availability",
+    "last_checked",
+    "evidence_sources"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "repository_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "availability": {
+      "enum": [
+        "open-source",
+        "source-available",
+        "free-proprietary",
+        "freemium",
+        "paid",
+        "unknown"
+      ]
+    },
+    "license": {
+      "type": "string"
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "evidence_sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

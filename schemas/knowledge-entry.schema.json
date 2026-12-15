@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/unlimited-bubbles/knowledge-entry.schema.json",
+  "title": "Unlimited Bubbles knowledge entry metadata",
+  "type": "object",
+  "required": [
+    "title",
+    "category",
+    "audience",
+    "last_checked",
+    "sources"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "category": {
+      "type": "string",
+      "minLength": 2
+    },
+    "audience": {
+      "enum": [
+        "Beginner",
+        "Intermediate",
+        "Advanced",
+        "All levels"
+      ]
+    },
+    "technology": {
+      "type": "string"
+    },
+    "version_context": {
+      "type": "string"
+    },
+    "last_checked": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

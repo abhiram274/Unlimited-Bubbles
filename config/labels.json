@@ -1,0 +1,122 @@
+[
+  {
+    "name": "knowledge-request",
+    "color": "1D76DB",
+    "description": "A requested concept, guide, or knowledge gap"
+  },
+  {
+    "name": "tool-submission",
+    "color": "5319E7",
+    "description": "A tool, library, agent, or project submission"
+  },
+  {
+    "name": "new-technology",
+    "color": "7057FF",
+    "description": "A technology or emerging topic proposal"
+  },
+  {
+    "name": "category-proposal",
+    "color": "0E8A16",
+    "description": "Propose a new knowledge category"
+  },
+  {
+    "name": "documentation",
+    "color": "0075CA",
+    "description": "Documentation contribution"
+  },
+  {
+    "name": "automation",
+    "color": "D4C5F9",
+    "description": "CI, validation, and workflow work"
+  },
+  {
+    "name": "bug",
+    "color": "D73A4A",
+    "description": "Something is not working"
+  },
+  {
+    "name": "good-first-issue",
+    "color": "7057FF",
+    "description": "Suitable for a first contribution"
+  },
+  {
+    "name": "beginner",
+    "color": "C2E0C6",
+    "description": "Beginner-level task"
+  },
+  {
+    "name": "intermediate",
+    "color": "FBCA04",
+    "description": "Intermediate-level task"
+  },
+  {
+    "name": "advanced",
+    "color": "B60205",
+    "description": "Advanced-level task"
+  },
+  {
+    "name": "programming",
+    "color": "C5DEF5",
+    "description": "Programming and languages"
+  },
+  {
+    "name": "artificial-intelligence",
+    "color": "5319E7",
+    "description": "AI, LLMs, agents, and tools"
+  },
+  {
+    "name": "cloud-devops",
+    "color": "006B75",
+    "description": "Cloud and DevOps"
+  },
+  {
+    "name": "web-development",
+    "color": "1D76DB",
+    "description": "Web and application development"
+  },
+  {
+    "name": "cybersecurity",
+    "color": "D93F0B",
+    "description": "Cybersecurity and defensive security"
+  },
+  {
+    "name": "open-source",
+    "color": "0E8A16",
+    "description": "Open-source ecosystem"
+  },
+  {
+    "name": "computer-science",
+    "color": "BFD4F2",
+    "description": "Computer science fundamentals"
+  },
+  {
+    "name": "emerging-technologies",
+    "color": "E99695",
+    "description": "Emerging and trending technologies"
+  },
+  {
+    "name": "needs-triage",
+    "color": "EDEDED",
+    "description": "Needs maintainer triage"
+  },
+  {
+    "name": "ready",
+    "color": "0E8A16",
+    "description": "Ready for a contributor"
+  },
+  {
+    "name": "in-progress",
+    "color": "FBCA04",
+    "description": "Work is in progress"
+  },
+  {
+    "name": "needs-review",
+    "color": "D876E3",
+    "description": "Awaiting review"
+  },
+  {
+    "name": "blocked",
+    "color": "B60205",
+    "description": "Blocked by a dependency or decision"
+  }
+]
