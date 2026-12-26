@@ -1,5 +1,17 @@
-# Cloud Devops
+# Cloud & DevOps
 
-This category is intentionally empty at launch.
+This category covers cloud platforms, containerization, orchestration, CI/CD pipelines, and infrastructure as code.
 
-To add knowledge, open or claim a relevant GitHub issue and follow the contribution guide. Do not add unreviewed content directly to the default branch.
+## Suggested Subfolders
+
+- `aws/` — Core AWS services, IAM, serverless, architecture
+- `azure/` — Azure compute, storage, networking
+- `docker/` — Dockerfiles, containers, volumes, Docker Compose
+- `kubernetes/` — Pods, deployments, services, Helm
+- `ci-cd/` — GitHub Actions, automated testing, deployment workflows
+
+## Contributing
+
+1. Claim or open an issue in [GitHub Issues](https://github.com/abhiram274/Unlimited-Bubbles/issues).
+2. Create the topic subfolder when adding your entry (e.g., `knowledge/cloud-devops/docker/fundamentals.md`).
+3. Follow [CONTRIBUTING.md](../../CONTRIBUTING.md).

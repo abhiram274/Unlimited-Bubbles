@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Contribution guidelines
-    url: https://github.com/OWNER/Unlimited-Bubbles/blob/main/CONTRIBUTING.md
+    url: https://github.com/abhiram274/Unlimited-Bubbles/blob/main/CONTRIBUTING.md
     about: Read the contribution guide before submitting an issue.
   - name: Community discussions
-    url: https://github.com/OWNER/Unlimited-Bubbles/discussions
-    about: Ask questions and discuss ideas. Replace OWNER/REPO after repository creation.
+    url: https://github.com/abhiram274/Unlimited-Bubbles/discussions
+    about: Ask questions and discuss ideas with the community.

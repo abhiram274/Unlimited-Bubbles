@@ -6,13 +6,17 @@
 
 ## Why does it matter?
 
+## Prerequisites
+
 ## Key ideas
 
 ## How it works
 
 ## Example
 
-## Common misconceptions or limitations
+## Common mistakes and best practices
+
+## Limitations
 
 ## Further learning
 

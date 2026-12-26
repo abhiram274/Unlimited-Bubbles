@@ -1,5 +1,16 @@
 # Web Development
 
-This category is intentionally empty at launch.
+This category covers frontend, backend, REST/GraphQL APIs, and web frameworks.
 
-To add knowledge, open or claim a relevant GitHub issue and follow the contribution guide. Do not add unreviewed content directly to the default branch.
+## Suggested Subfolders
+
+- `react/` — React fundamentals, hooks, state management
+- `nodejs/` — Node.js, Express, async APIs, middleware
+- `spring-boot/` — Java Spring Boot, JPA, REST services
+- `angular/` — Angular components, routing, services
+
+## Contributing
+
+1. Claim or open an issue in [GitHub Issues](https://github.com/abhiram274/Unlimited-Bubbles/issues).
+2. Create the technology subfolder when adding your entry (e.g., `knowledge/web-development/react/hooks-basics.md`).
+3. Follow [`templates/concept-template.md`](../../templates/concept-template.md) or [`templates/tutorial-template.md`](../../templates/tutorial-template.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md).

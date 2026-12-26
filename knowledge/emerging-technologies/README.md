@@ -1,5 +1,9 @@
 # Emerging Technologies
 
-This category is intentionally empty at launch.
+This category covers emerging standards, protocols, hardware/software paradigms, and experimental technologies.
 
-To add knowledge, open or claim a relevant GitHub issue and follow the contribution guide. Do not add unreviewed content directly to the default branch.
+## Contributing
+
+1. Claim or open a **New technology proposal** or **Knowledge request** issue in [GitHub Issues](https://github.com/abhiram274/Unlimited-Bubbles/issues).
+2. Include `Maturity`, `Version/context`, and `Last checked` metadata so readers know how stable the technology is.
+3. Follow [`templates/technology-template.md`](../../templates/technology-template.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md).
