@@ -1,0 +1,11 @@
+
+title: "Java Programming Fundamentals"
+category: "Programming"
+audience: "Beginner"
+technology: "Java"
+version_context: "Core Java fundamentals"
+last_checked: "2026-12-20"
+sources:
+  - "https://docs.oracle.com/javase/tutorial/"
+  - "https://dev.java/learn/"
+  - "https://docs.oracle.com/en/java/javase/"
