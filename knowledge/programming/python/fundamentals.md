@@ -27,38 +27,45 @@ Write clear, fast, maintainable code for everything from task automation and web
 ## Installation and Environment Setup
 
 ### Installing Python
+
 We recommend using **Python 3.14.x**, or any stable and generally compatible version.
 You can download them from the [official Python website](https://www.python.org/downloads)
 
 Be sure to mark the **Add python.exe to PATH** checkbox
 
-
 ![Python installer showing the Add Python to PATH option](images/add-python-to-path.png)
 
 ### Choosing a Code Editor
+
 A code editor is a specialized text-editing program designed specifically for writing and editing software source code. It improves productivity by offering helpful features like syntax highlighting, auto-completion, and real-time error detection.
 
-We recommend installing [Visual Studio Code](https://code.visualstudio.com) 
+We recommend installing [Visual Studio Code](https://code.visualstudio.com)
 
 However, other options available are:
+
 - [PyCharm](https://www.jetbrains.com/pycharm/)
 - [Spyder](https://www.spyder-ide.org)
 - [Sublime Text](https://www.sublimetext.com)
 
 ### Verifying the installation
+
 If you are on **Windows** the associated keyword on the terminal is `python` or `py`, so open your terminal and write:
+
 ```powershell
 python --version
 ```
+
 or
+
 ```powershell
 py --version
 ```
 
 However if you are on **Linux** or **macOS**, the typical keyword will be `python3`:
+
 ```bash
 python3 --version
-``` 
+```
 
 It should return something like: `Python 3.14.11`
 
@@ -70,11 +77,15 @@ Python scripts end with the `.py` extension, so you can create a Python script n
 
 Start coding this simple line of code:
 ```python
+
 print("Hello World!")
+
 ```
 And try running the script with this command (remember **Linux** and **macOS** use `python3`):
 ```bash
+
 python hello.py
+
 ```
 It should print: Hello World!
 
@@ -88,15 +99,21 @@ However, when you need functionality that Python does not provide by default, yo
 
 To **install a package**, open your terminal and run:
 ```python
+
 python -m pip install package_name
+
 ```
 For example, to install the **requests** package:
 ```python
+
 python -m pip install requests
+
 ```
 Once installed, you can import it into your scripts:
 ```python
+
 import requests
+
 ```
 Useful commands:
 - python -m pip **list**: Lists installed packages.
@@ -121,7 +138,7 @@ A **variable** is a named container that stores a value in memory. As Python is 
 |`range`|48 bytes|`indices = range(0, 10, 2) // range(start, end, step)`|Lazy sequence of integers
 |`None` (`NoneType`)|16 bytes|`result = None`|Absence of value / null
 
---- 
+---
 
 ### 2. Operators and Expressions
 
@@ -136,15 +153,18 @@ A **variable** is a named container that stores a value in memory. As Python is 
 > **Important:** `4 / 2` in Python performs **float division** and evaluates to `2.0`, not `2`. Use `4 // 2` if you want an `integer` result (`2`).
 
 ```python
+
 3 + 5 == 8    # True
 3 - 5 < 0     # True,  -2 < 0
 3 * 5 != 15   # False, 15 == 15
 3 / 5 <= 0.6  # True,  0.6 <= 0.6
 3 // 5 == 0   # True
 17 % 2 == 0   # False, 1 != 0
+
 ```
 
 ```python
+
 [5, 6, 7] is not None   # True
 "dog" in ["cat", "dog", "snake", "owl"] # True
 
@@ -154,6 +174,7 @@ a -= 10 # -3
 a *= 2  # -6
 a /= 2  # -3.0
 a **= 2 # 9.0
+
 ```
 
 ---
@@ -164,14 +185,16 @@ a **= 2 # 9.0
 - elif: Runs if condition2 is met while condition1 fails
 
 ```python
+
 score = 85
 
-if score >= 90: 
+if score >= 90:
     print("Grade: A")
 elif score >= 75:
     print("Grade: B")  #  <-- Expected Ouput
 else:
     print("Grade: C")
+
 ```
 
 ---
@@ -183,7 +206,9 @@ else:
 - **`while` loop:** Best when repeating until a condition becomes false.
 
 ```python
+
 # for loop
+
 for i in range(3):
     print("Step", i)    # Step 0
                         # Step 1
@@ -196,11 +221,13 @@ for n in scores:
                         # Score: 12
 
 # while loop
+
 count = 3
 while count > 0:
     print("Countdown:", count)  # Countdown: 3
     count -= 1                  # Countdown: 2
-                                # Countdown: 1 
+                                # Countdown: 1
+
 ```
 
 ---
@@ -211,15 +238,17 @@ A string in Python (`str`) is a **sequence of characters** (letters, numbers, sp
 #### Quick examples
 
 ```python
+
 greeting = "Hello, World!"
 username = 'ana_26'
 note = """First line
 Second line"""
+
 ```
 
 #### The basics to know
 
-- **Length:** ``len(greetings)`` counts characters (including spaces)
+- **Length:** ``len(greeting)`` counts characters (including spaces)
 - **Indexing:** ``greeting[0]`` returns `"H"` (0-based; `greeting[-1]` is the last character)
 - **Concatenation:** `"Hello" + "Python"` joins strings together
 - **f-strings:** `f"Hello, {username}"` drops variables straight into text
@@ -233,9 +262,11 @@ Mutable means you can change, add, remove or reorder items without building a br
 #### Quick examples
 
 ```python
+
 fruits = ["apple", "pear", "grape"]
 mixed = [1, "two", True, [3, 4]]
 empty = []
+
 ```
 
 #### The basics to know
@@ -254,9 +285,11 @@ Immutable means once created, you cannot change, add, or remove items; making tu
 #### Quick examples
 
 ```python
+
 coordinates = (10.5, 20.8)
 mixed = (1, "two", True)
 single = (42,)  # Note the trailing comma for a single-item tuple
+
 ```
 
 #### The basics to know
@@ -275,9 +308,11 @@ Because sets automatically drop duplicates and have no fixed order, they are gre
 #### Quick examples
 
 ```python
+
 tags = {"python", "coding", "python"}  # Duplicates are removed -> {"python", "coding"}
 numbers = {1, 2, 3, 4}
 empty = set()  # Note: {} creates an empty dictionary, not a set
+
 ```
 #### The basics to know
 
@@ -295,9 +330,11 @@ Instead of accessing items by position, you look up values using a unique, immut
 #### Quick examples
 
 ```python
+
 user = {"name": "Ana", "age": 26, "active": True}
 scores = {1: "Gold", 2: "Silver"}
 empty = {}
+
 ```
 
 #### The basics to know
@@ -316,6 +353,7 @@ Functions help organize code, avoid repetition, and break complex problems into 
 #### Quick examples
 
 ```python
+
 def greet(name):
     return f"Hello, {name}!"
 
@@ -323,6 +361,7 @@ message = greet("Ana")  # "Hello, Ana!"
 
 def log_status():
     print("System running...")  # Returns None implicitly
+
 ```
 
 #### The basics to know
@@ -341,7 +380,9 @@ Python gives you several flexible ways to pass data depending on whether values 
 #### Quick examples
 
 ```python
+
 # Positional, keyword, and default parameter
+
 def create_user(username, role="viewer", active=True):
     return {"user": username, "role": role, "active": active}
 
@@ -349,10 +390,12 @@ create_user("ana_26")                         # Uses defaults
 create_user("luis_99", active=False)          # Keyword argument
 
 # Variable-length arguments (*args and **kwargs)
+
 def summary(*scores, **details):
     return sum(scores), details
 
 summary(10, 8, 9, subject="Math", term=1)     # (27, {'subject': 'Math', 'term': 1})
+
 ```
 
 #### The basics to know
@@ -371,11 +414,13 @@ It automatically returns the result of that single expression, making it handy f
 #### Quick examples
 
 ```python
+
 add = lambda a, b: a + b
 add(3, 5)  # 8
 
 users = [{"name": "Ana", "age": 26}, {"name": "Luis", "age": 21}]
 by_age = sorted(users, key=lambda u: u["age"])
+
 ```
 
 #### The basics to know
@@ -393,6 +438,7 @@ When risky code raises an exception (like dividing by zero or missing a file), P
 #### Quick examples
 
 ```python
+
 try:
     num = int(input("Enter a number: "))
     result = 10 / num
@@ -404,6 +450,7 @@ else:
     print(f"Result: {result}")  # Runs only if no exception occurred
 finally:
     print("Execution finished.")  # Always runs, error or not
+
 ```
 
 #### The basics to know
@@ -422,14 +469,18 @@ Using the `with` statement (**context manager**) is the standard best practice b
 #### Quick examples
 
 ```python
+
 # Writing to a file (overwrites existing content)
+
 with open("notes.txt", "w", encoding="utf-8") as file:
     file.write("First line\n")
     file.write("Second line\n")
 
 # Reading from a file
+
 with open("notes.txt", "r", encoding="utf-8") as file:
     content = file.read()  # Reads the entire file as a single string
+
 ```
 
 #### The basics to know
@@ -448,6 +499,7 @@ An **object** (or instance) is a concrete item created from a class, like buildi
 #### Quick examples
 
 ```python
+
 class User:
     # Constructor: runs automatically when creating a new object
     def __init__(self, username, role="member"):
@@ -458,12 +510,12 @@ class User:
     def greet(self):
         return f"Hi, I'm {self.username} ({self.role})"
 
-
 ana = User("ana_26", role="admin")
 luis = User("luis_99")
 
 ana.greet()   # "Hi, I'm ana_26 (admin)"
 luis.role     # "member"
+
 ```
 
 #### The basics to know
@@ -481,9 +533,13 @@ A **module** is a single `.py` file containing functions, classes, or variables,
 #### Quick examples
 
 ```python
+
 # Directory layout:
+
 # shop/
+
 #   __init__.py
+
 #   pricing.py   -> defines apply_discount(price, pct)
 
 import math
@@ -493,6 +549,7 @@ from shop.pricing import apply_discount as discount
 radius = 5
 area = math.pi * radius**2
 final_price = discount(100, 15)
+
 ```
 
 #### The basics to know
@@ -505,6 +562,7 @@ final_price = discount(100, 15)
 
 ## Example
 ```python
+
 from statistics import mean
 
 class Student:
@@ -514,7 +572,6 @@ class Student:
 
     def average(self):
         return mean(self.grades)
-
 
 students = [
     Student("Alice", [8, 9, 10]),
@@ -531,13 +588,16 @@ for student in students:
         print(f"{student.name}: {average} - {get_status(average)}")
     except ValueError:
         print(f"{student.name}: No grades available.")
+
 ```
 #### Expected output:
 ```
+
 Alice: 9 - Passed
 Bob: 4 - Failed
 Charlie: 8 - Passed
 David: No grades available.
+
 ```
 ## Common mistakes and best practices
 - Using `=` instead of `==` in comparisons: Use `==` to **compare** values and `=` to **assign** them.
@@ -557,14 +617,14 @@ David: No grades available.
 - Writing excessively long functions: Keep functions focused on a single responsibility.
 
 ## Practical Exercises
-#### Beginner
+### Beginner
 1. Basic Calculator: Ask the user for two numbers and display their sum, subtraction, multiplication and division.
 2. Even or Odd: Ask for an integer and determine whether it is even or odd.
 3. Temperature Converter: Convert a temperature from Celsius to Fahrenheit and vice versa.
 4. Number Guessing Game: Generate a random number and let the user guess it using a while loop.
 5. Multiplication Table: Ask for a number and print its multiplication table using a for loop.
 6. String Analyzer: Ask for a sentence and display its length, number of words and uppercase version.
-#### Intermediate
+### Intermediate
 7. List Statistics: Given a list of numbers, calculate the minimum, maximum, sum and average.
 8. Remove Duplicates: Remove duplicate elements from a list while preserving their original order.
 9. Word Frequency Counter: Count how many times each word appears in a sentence using a dictionary.
@@ -573,7 +633,7 @@ David: No grades available.
 12. Lambda Sorting: Sort a list of dictionaries containing names and ages using a lambda function.
 13. Set Operations: Given two sets of numbers, display their union, intersection and difference.
 14. Tuple Records: Store information about several products using tuples and calculate their total price.
-#### Advanced
+### Advanced
 15. Bank Account: Create a BankAccount class with deposit, withdrawal and balance-checking methods.
 16. Inheritance: Create a base Animal class and extend it with different animal classes that implement their own methods.
 17. Contact Book: Build a contact manager using dictionaries, functions and exception handling.
@@ -592,7 +652,7 @@ Note: Try to solve the exercises independently before looking for solutions. Foc
 - **Packaging and distribution:** Distributing Python applications as standalone executables can require additional tools and configuration, and the resulting files may be relatively large.
 
 ## Further Learning
-For more information, check the official [Python documentation](https://docs.python.org/3/) 
+For more information, check the official [Python documentation](https://docs.python.org/3/)
 
 ## Metadata
 
